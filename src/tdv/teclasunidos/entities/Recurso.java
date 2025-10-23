@@ -5,7 +5,7 @@ public class Recurso {
     private String ubicacion;
 
     public Recurso(String nombre, String ubicacion) {
-    	if (nombre=="Oficina") {
+    	if ("Oficina".equals(nombre)) {
     		return ;
     }
         this.nombre = nombre;
